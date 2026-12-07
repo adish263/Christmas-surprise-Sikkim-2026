@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Santa’s Ticket Booth · Sikkim Christmas 2026</title>
+<meta name="description" content="Book a ₹99 ticket for your child by 24 December and Santa delivers a surprise gift on 25 December. Sikkim.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--spruce:#0f2a24;--pine:#173b33;--snow:#f6f8f7;--berry:#c22b36;--gold:#f0b94f;--mist:#b9cdc7;
+--serif:"Fraunces",Georgia,serif;--sans:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--spruce);color:var(--snow);font:400 17px/1.6 var(--sans);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);line-height:1.1;margin:0}
+h1{font-size:clamp(2.6rem,9vw,5.2rem);font-weight:800}
+h2{font-size:clamp(1.8rem,5vw,2.6rem);font-weight:600;margin-bottom:12px}
+p{margin:0 0 14px;max-width:62ch}
+section{padding:56px 0}
+.btn{display:inline-block;background:var(--berry);color:#fff;font-weight:700;padding:14px 26px;border-radius:999px;text-decoration:none;border:0;font:700 17px var(--sans);cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:transparent;border:2px solid var(--gold);color:var(--gold)}
+header.hero{position:relative;overflow:hidden;padding:72px 0 56px;background:radial-gradient(ellipse at 80% 0,#245246 0,var(--spruce) 62%)}
+.hero p.lead{font-size:1.2rem;color:var(--mist)}
+.hero .price{display:inline-flex;align-items:baseline;gap:10px;margin:22px 0 26px;background:var(--snow);color:var(--spruce);padding:10px 22px;border-radius:18px;transform:rotate(-2deg)}
+.price b{font:800 2.6rem var(--serif)}
+.price span{font-weight:700}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+#count{display:flex;gap:10px;margin-top:34px;flex-wrap:wrap}
+#count div{background:var(--pine);border-radius:14px;padding:10px 16px;min-width:76px;text-align:center}
+#count b{display:block;font:800 1.8rem var(--serif);color:var(--gold)}
+#count small{color:var(--mist)}
+.flake{position:absolute;top:-20px;color:#fff;opacity:.55;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translateY(560px) translateX(30px)}}
+@media (prefers-reduced-motion:reduce){.flake{display:none}.btn{transition:none}}
+.band{background:var(--pine)}
+.steps{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:16px;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:16px;align-items:flex-start}
+.steps li::before{content:counter(s);flex:none;width:42px;height:42px;border-radius:50%;background:var(--gold);color:var(--spruce);font:800 1.2rem/42px var(--serif);text-align:center}
+.steps b{display:block}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.box{background:var(--snow);color:var(--spruce);border-radius:22px;padding:24px}
+.box h3{font-size:1.4rem;margin-bottom:10px}
+.qr{width:100%;max-width:340px;aspect-ratio:1;border-radius:14px;background:#e3ebe8 center/cover;display:grid;place-items:center;text-align:center;font-size:.9rem;padding:12px;margin:10px 0}
+.qr img{width:100%;height:100%;object-fit:contain;border-radius:14px}
+label{display:block;font-weight:700;margin:12px 0 4px}
+input{width:100%;padding:12px 14px;border-radius:12px;border:2px solid #c9d8d3;font:400 17px var(--sans);color:var(--spruce)}
+.kit{columns:2 220px;padding-left:20px;margin:16px 0 0;color:var(--snow)}
+.kit li{margin-bottom:6px}
+.who{display:flex;gap:28px;flex-wrap:wrap;margin-top:12px}
+.who div{border-left:4px solid var(--gold);padding-left:14px}
+.who b{font:600 1.3rem var(--serif);display:block}
+footer{padding:30px 0 44px;color:var(--mist);text-align:center;font-size:.95rem}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div id="snow" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <p style="color:var(--gold);font-weight:700">Sikkim Christmas 2026</p>
+    <h1>Santa has a gift<br>with your child’s name on it.</h1>
+    <p class="lead">Book a ticket online by 24 December. On 25 December, Santa delivers a Christmas surprise. No venue to travel to, nothing to queue for.</p>
+    <div class="price"><b>₹99</b><span>per child</span></div>
+    <div class="cta">
+      <a class="btn" href="#book">Book a ticket</a>
+      <a class="btn alt" href="#how">How it works</a>
+    </div>
+    <div id="count" aria-live="off"></div>
+  </div>
+</header>
+
+<section id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><div><b>Book by 24 December</b>Fill in your child’s details below. It opens WhatsApp with the message ready to send.</div></li>
+      <li><div><b>Pay ₹99 by UPI</b>Scan the QR code and send us the payment screenshot on WhatsApp.</div></li>
+      <li><div><b>Get a confirmation</b>We reply to confirm the ticket for your child.</div></li>
+      <li><div><b>Santa delivers on 25 December</b>Your child gets a surprise gift from Santa.</div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="book">
+  <div class="wrap">
+    <h2>Book your child’s ticket</h2>
+    <p>One ticket per child. Booking closes on 24 December.</p>
+    <div class="grid">
+      <div class="box">
+        <h3>1. Child’s details</h3>
+        <label for="child">Child’s name</label>
+        <input id="child" autocomplete="off" placeholder="e.g. Pema">
+        <label for="age">Age</label>
+        <input id="age" inputmode="numeric" placeholder="e.g. 7">
+        <label for="parent">Parent’s name</label>
+        <input id="parent" autocomplete="name" placeholder="Your name">
+        <label for="place">Delivery area in Sikkim</label>
+        <input id="place" autocomplete="off" placeholder="Town or locality">
+        <label for="pin">Pincode</label>
+        <input id="pin" inputmode="numeric" maxlength="6" autocomplete="postal-code" placeholder="6-digit pincode">
+        <p id="err" role="alert" style="color:var(--berry);margin:10px 0 0;font-weight:700"></p>
+        <p style="margin-top:14px"><button class="btn" id="send" type="button">Send booking on WhatsApp</button></p>
+      </div>
+      <div class="box">
+        <h3>2. Pay ₹99 by UPI</h3>
+        <div class="qr"><img src="upi-qr.png" alt="UPI QR code to pay ₹99" onerror="this.parentNode.textContent='Add your UPI QR as upi-qr.png next to this file'"></div>
+        <p>Pay ₹99 per child, then send the screenshot on WhatsApp so we can confirm your ticket.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>It’s a surprise</h2>
+    <p>Santa is keeping this one a secret. Every child who books gets a small Christmas gift on 25 December, and that’s all we’ll say.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Questions? Message us</h2>
+    <p>We reply on WhatsApp.</p>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/918016702137" target="_blank" rel="noopener">WhatsApp +91 80167 02137</a>
+      <a class="btn alt" href="https://wa.me/918293646556" target="_blank" rel="noopener">WhatsApp +91 82936 46556</a>
+    </div>
+    <div class="who">
+      <div><b>AGNIT</b>Adish Khati, organiser</div>
+      <div><b>RAIZEN</b>Triens Pradhan, organiser</div>
+    </div>
+  </div>
+</section>
+
+<footer>Made in Sikkim for Christmas 2026. Booking closes 24 December, gifts arrive 25 December.</footer>
+
+<script>
+(function(){
+  var deadline=new Date(2026,11,24,23,59,59);
+  var box=document.getElementById('count');
+  function tick(){
+    var ms=deadline-new Date();
+    if(ms<=0){box.innerHTML='<div><b>Closed</b><small>Booking is over for 2026</small></div>';return}
+    var d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60;
+    box.innerHTML=[[d,'days'],[h,'hours'],[m,'mins']].map(function(x){return '<div><b>'+x[0]+'</b><small>'+x[1]+'</small></div>'}).join('')+'<div style="align-self:center;background:none;color:var(--mist)">left to book</div>';
+  }
+  tick();setInterval(tick,30000);
+
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var s=document.getElementById('snow'),t='';
+    for(var i=0;i<24;i++){t+='<span class="flake" style="left:'+(i*4.2+Math.random()*3)+'%;font-size:'+(10+Math.random()*14)+'px;animation-duration:'+(7+Math.random()*8)+'s;animation-delay:-'+(Math.random()*12)+'s">❄</span>'}
+    s.innerHTML=t;
+  }
+
+  document.getElementById('send').addEventListener('click',function(){
+    var v=function(id){return document.getElementById(id).value.trim()};
+    var c=v('child'),a=v('age'),p=v('parent'),l=v('place'),z=v('pin'),e=document.getElementById('err');
+    if(!c||!a||!p||!l||!z){e.textContent='Please fill in all five fields.';return}
+    if(!/^\d{6}$/.test(z)){e.textContent='Pincode must be 6 digits.';return}
+    e.textContent='';
+    var msg='Hello! I want to book a Santa ticket (₹99).\nChild: '+c+'\nAge: '+a+'\nParent: '+p+'\nArea: '+l+'\nPincode: '+z+'\nI will send the UPI payment screenshot here.';
+    window.open('https://wa.me/918016702137?text='+encodeURIComponent(msg),'_blank');
+  });
+})();
+</script>
+</body>
+</html>
